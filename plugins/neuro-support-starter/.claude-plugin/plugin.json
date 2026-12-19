@@ -1,6 +1,6 @@
 {
   "name": "neuro-support-starter",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Neuro Support's free starter pack: nine skills (capture, next step, today, wind-down, appointments, weekly reset, week note, worst day, the phone button) and the free Neuro Support connector.",
   "author": {
     "name": "Neuro Support",
@@ -8,5 +8,6 @@
   },
   "homepage": "https://neurosupport.co.nz/starter-pack",
   "repository": "https://github.com/Neur0Support/neuro-support-starter",
-  "license": "MIT"
+  "license": "MIT",
+  "privacyPolicyUrl": "https://neurosupport.co.nz/privacy#for-your-agent"
 }

@@ -1,0 +1,15 @@
+{
+  "name": "neuro-support-free",
+  "description": "Neuro Support's free starter pack for your own Claude.",
+  "owner": {
+    "name": "Neuro Support",
+    "email": "jamie@neurosupport.co.nz"
+  },
+  "plugins": [
+    {
+      "name": "neuro-support-starter",
+      "source": "./plugins/neuro-support-starter",
+      "description": "Nine skills that hold what you need to remember and give you one next step, plus the free Neuro Support connector."
+    }
+  ]
+}

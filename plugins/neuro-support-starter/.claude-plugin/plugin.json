@@ -1,0 +1,10 @@
+{
+  "name": "neuro-support-starter",
+  "version": "1.1.0",
+  "description": "Neuro Support's free starter pack: nine skills (capture, next step, today, wind-down, appointments, weekly reset, week note, worst day, the phone button) and the free Neuro Support connector.",
+  "author": {
+    "name": "Neuro Support",
+    "email": "jamie@neurosupport.co.nz"
+  },
+  "homepage": "https://neurosupport.co.nz"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "neuro-support": {
+      "type": "http",
+      "url": "https://agent.neurosupport.co.nz/mcp"
+    }
+  }
+}

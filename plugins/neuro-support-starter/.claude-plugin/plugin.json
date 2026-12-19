@@ -1,7 +1,7 @@
 {
   "name": "neuro-support-starter",
-  "version": "1.1.2",
-  "description": "Neuro Support's free starter pack: nine skills (capture, next step, today, wind-down, appointments, weekly reset, week note, worst day, the phone button) and the free Neuro Support connector.",
+  "version": "1.1.3",
+  "description": "Nine skills that help your own Claude hold what you need to remember and give you one next step, with the free Neuro Support connector built in. From a support service for neurodivergent adults in New Zealand.",
   "author": {
     "name": "Neuro Support",
     "email": "jamie@neurosupport.co.nz"
@@ -9,5 +9,18 @@
   "homepage": "https://neurosupport.co.nz/starter-pack",
   "repository": "https://github.com/Neur0Support/neuro-support-starter",
   "license": "MIT",
-  "privacyPolicyUrl": "https://neurosupport.co.nz/privacy#for-your-agent"
+  "privacyPolicyUrl": "https://neurosupport.co.nz/privacy#for-your-agent",
+  "displayName": "Neuro Support starter pack",
+  "keywords": [
+    "adhd",
+    "autism",
+    "neurodivergent",
+    "reminders",
+    "calendar",
+    "routines",
+    "disability",
+    "new zealand"
+  ],
+  "supportUrl": "https://neurosupport.co.nz/contact",
+  "documentationUrl": "https://neurosupport.co.nz/starter-pack"
 }
